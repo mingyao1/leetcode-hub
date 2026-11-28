@@ -2652,5 +2652,14 @@
       "us",
       "cn"
     ]
+  },
+  "subsets-ii": {
+    "title": "Subsets II",
+    "difficulty": "Medium",
+    "paid_only": false,
+    "available_on": [
+      "us",
+      "cn"
+    ]
   }
 }
