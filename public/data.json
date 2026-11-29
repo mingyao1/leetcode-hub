@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-28T23:58:59.428246Z",
+  "generated_at": "2026-11-29T07:13:46.465208Z",
   "timezone": "America/New_York",
   "daily": {
-    "date": "2026-11-28",
-    "title": "Maximum Number of Items From Sale II",
-    "slug": "maximum-number-of-items-from-sale-ii",
-    "difficulty": "Medium",
-    "url": "https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/"
+    "date": "2026-11-29",
+    "title": "Process Restricted Friend Requests",
+    "slug": "process-restricted-friend-requests",
+    "difficulty": "Hard",
+    "url": "https://leetcode.com/problems/process-restricted-friend-requests/"
   },
   "users": [
     {
@@ -22,7 +22,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-11-28T23:58:59.428246Z",
+      "last_fetched": "2026-11-29T07:13:46.465208Z",
       "stale": false,
       "error": null
     },
@@ -39,7 +39,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-11-28T23:58:59.428246Z",
+      "last_fetched": "2026-11-29T07:13:46.465208Z",
       "stale": false,
       "error": null
     },
@@ -56,7 +56,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-11-28T23:58:59.428246Z",
+      "last_fetched": "2026-11-29T07:13:46.465208Z",
       "stale": false,
       "error": null
     },
@@ -72,8 +72,8 @@
       },
       "streak": 1,
       "solved_last_7d": 30,
-      "active_today": true,
-      "last_fetched": "2026-11-28T23:58:59.428246Z",
+      "active_today": false,
+      "last_fetched": "2026-11-29T07:13:46.465208Z",
       "stale": false,
       "error": null
     },
@@ -90,7 +90,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-11-28T23:58:59.428246Z",
+      "last_fetched": "2026-11-29T07:13:46.465208Z",
       "stale": false,
       "error": null
     },
@@ -107,7 +107,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-11-28T23:58:59.428246Z",
+      "last_fetched": "2026-11-29T07:13:46.465208Z",
       "stale": false,
       "error": null
     }
