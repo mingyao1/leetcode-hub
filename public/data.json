@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:13:46.465208Z",
+  "generated_at": "2026-11-29T16:29:47.966890Z",
   "timezone": "America/New_York",
   "daily": {
     "date": "2026-11-29",
@@ -22,7 +22,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-11-29T07:13:46.465208Z",
+      "last_fetched": "2026-11-29T16:29:47.966890Z",
       "stale": false,
       "error": null
     },
@@ -39,7 +39,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-11-29T07:13:46.465208Z",
+      "last_fetched": "2026-11-29T16:29:47.966890Z",
       "stale": false,
       "error": null
     },
@@ -56,7 +56,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-11-29T07:13:46.465208Z",
+      "last_fetched": "2026-11-29T16:29:47.966890Z",
       "stale": false,
       "error": null
     },
@@ -73,7 +73,7 @@
       "streak": 1,
       "solved_last_7d": 30,
       "active_today": false,
-      "last_fetched": "2026-11-29T07:13:46.465208Z",
+      "last_fetched": "2026-11-29T16:29:47.966890Z",
       "stale": false,
       "error": null
     },
@@ -90,7 +90,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-11-29T07:13:46.465208Z",
+      "last_fetched": "2026-11-29T16:29:47.966890Z",
       "stale": false,
       "error": null
     },
@@ -107,7 +107,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-11-29T07:13:46.465208Z",
+      "last_fetched": "2026-11-29T16:29:47.966890Z",
       "stale": false,
       "error": null
     }
@@ -1228,18 +1228,6 @@
       "url_us": "https://leetcode.com/problems/spiral-matrix/",
       "url_cn": "https://leetcode.cn/problems/spiral-matrix/",
       "timestamp": 1793387795
-    },
-    {
-      "handle": "ConnieXuuu",
-      "display_name": "CX_Real",
-      "region": "us",
-      "slug": "maximum-sum-circular-subarray",
-      "title": "Maximum Sum Circular Subarray",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/maximum-sum-circular-subarray/",
-      "url_cn": "https://leetcode.cn/problems/maximum-sum-circular-subarray/",
-      "timestamp": 1793369775
     }
   ]
 }
