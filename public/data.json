@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T04:09:46.681723Z",
+  "generated_at": "2026-11-30T16:08:41.027584Z",
   "timezone": "America/New_York",
   "daily": {
     "date": "2026-11-30",
@@ -22,7 +22,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-11-30T04:09:46.681723Z",
+      "last_fetched": "2026-11-30T16:08:41.027584Z",
       "stale": false,
       "error": null
     },
@@ -39,7 +39,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-11-30T04:09:46.681723Z",
+      "last_fetched": "2026-11-30T16:08:41.027584Z",
       "stale": false,
       "error": null
     },
@@ -56,7 +56,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-11-30T04:09:46.681723Z",
+      "last_fetched": "2026-11-30T16:08:41.027584Z",
       "stale": false,
       "error": null
     },
@@ -66,14 +66,14 @@
       "region": "us",
       "solved": {
         "easy": 31,
-        "medium": 81,
+        "medium": 82,
         "hard": 4,
-        "total": 116
+        "total": 117
       },
-      "streak": 2,
-      "solved_last_7d": 38,
+      "streak": 3,
+      "solved_last_7d": 20,
       "active_today": true,
-      "last_fetched": "2026-11-30T04:09:46.681723Z",
+      "last_fetched": "2026-11-30T16:08:41.027584Z",
       "stale": false,
       "error": null
     },
@@ -90,7 +90,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-11-30T04:09:46.681723Z",
+      "last_fetched": "2026-11-30T16:08:41.027584Z",
       "stale": false,
       "error": null
     },
@@ -107,12 +107,60 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-11-30T04:09:46.681723Z",
+      "last_fetched": "2026-11-30T16:08:41.027584Z",
       "stale": false,
       "error": null
     }
   ],
   "feed": [
+    {
+      "handle": "chuchu4708",
+      "display_name": "Chu",
+      "region": "us",
+      "slug": "product-of-array-except-self",
+      "title": "Product of Array Except Self",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "url_us": "https://leetcode.com/problems/product-of-array-except-self/",
+      "url_cn": "https://leetcode.cn/problems/product-of-array-except-self/",
+      "timestamp": 1796018976
+    },
+    {
+      "handle": "chuchu4708",
+      "display_name": "Chu",
+      "region": "us",
+      "slug": "find-pivot-index",
+      "title": "Find Pivot Index",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "url_us": "https://leetcode.com/problems/find-pivot-index/",
+      "url_cn": "https://leetcode.cn/problems/find-pivot-index/",
+      "timestamp": 1796018001
+    },
+    {
+      "handle": "chuchu4708",
+      "display_name": "Chu",
+      "region": "us",
+      "slug": "matrix-block-sum",
+      "title": "Matrix Block Sum",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "url_us": "https://leetcode.com/problems/matrix-block-sum/",
+      "url_cn": "https://leetcode.cn/problems/matrix-block-sum/",
+      "timestamp": 1796017485
+    },
+    {
+      "handle": "chuchu4708",
+      "display_name": "Chu",
+      "region": "us",
+      "slug": "different-ways-to-add-parentheses",
+      "title": "Different Ways to Add Parentheses",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "url_us": "https://leetcode.com/problems/different-ways-to-add-parentheses/",
+      "url_cn": "https://leetcode.cn/problems/different-ways-to-add-parentheses/",
+      "timestamp": 1796016699
+    },
     {
       "handle": "chuchu4708",
       "display_name": "Chu",
@@ -1204,18 +1252,6 @@
       "url_us": "https://leetcode.com/problems/squares-of-a-sorted-array/",
       "url_cn": "https://leetcode.cn/problems/squares-of-a-sorted-array/",
       "timestamp": 1793581071
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "sort-colors",
-      "title": "Sort Colors",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/sort-colors/",
-      "url_cn": "https://leetcode.cn/problems/sort-colors/",
-      "timestamp": 1793426712
     }
   ]
 }

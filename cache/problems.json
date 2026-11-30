@@ -2670,5 +2670,14 @@
       "us",
       "cn"
     ]
+  },
+  "different-ways-to-add-parentheses": {
+    "title": "Different Ways to Add Parentheses",
+    "difficulty": "Medium",
+    "paid_only": false,
+    "available_on": [
+      "us",
+      "cn"
+    ]
   }
 }
