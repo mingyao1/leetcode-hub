@@ -2661,5 +2661,14 @@
       "us",
       "cn"
     ]
+  },
+  "number-of-closed-islands": {
+    "title": "Number of Closed Islands",
+    "difficulty": "Medium",
+    "paid_only": false,
+    "available_on": [
+      "us",
+      "cn"
+    ]
   }
 }
