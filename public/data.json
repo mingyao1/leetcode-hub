@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30T16:08:41.027584Z",
+  "generated_at": "2026-12-01T07:16:01.819037Z",
   "timezone": "America/New_York",
   "daily": {
-    "date": "2026-11-30",
-    "title": "Apply Discount Every n Orders",
-    "slug": "apply-discount-every-n-orders",
+    "date": "2026-12-01",
+    "title": "Ugly Number III",
+    "slug": "ugly-number-iii",
     "difficulty": "Medium",
-    "url": "https://leetcode.com/problems/apply-discount-every-n-orders/"
+    "url": "https://leetcode.com/problems/ugly-number-iii/"
   },
   "users": [
     {
@@ -22,7 +22,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-11-30T16:08:41.027584Z",
+      "last_fetched": "2026-12-01T07:16:01.819037Z",
       "stale": false,
       "error": null
     },
@@ -39,7 +39,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-11-30T16:08:41.027584Z",
+      "last_fetched": "2026-12-01T07:16:01.819037Z",
       "stale": false,
       "error": null
     },
@@ -56,7 +56,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-11-30T16:08:41.027584Z",
+      "last_fetched": "2026-12-01T07:16:01.819037Z",
       "stale": false,
       "error": null
     },
@@ -72,8 +72,8 @@
       },
       "streak": 3,
       "solved_last_7d": 20,
-      "active_today": true,
-      "last_fetched": "2026-11-30T16:08:41.027584Z",
+      "active_today": false,
+      "last_fetched": "2026-12-01T07:16:01.819037Z",
       "stale": false,
       "error": null
     },
@@ -90,7 +90,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-11-30T16:08:41.027584Z",
+      "last_fetched": "2026-12-01T07:16:01.819037Z",
       "stale": false,
       "error": null
     },
@@ -107,7 +107,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-11-30T16:08:41.027584Z",
+      "last_fetched": "2026-12-01T07:16:01.819037Z",
       "stale": false,
       "error": null
     }
