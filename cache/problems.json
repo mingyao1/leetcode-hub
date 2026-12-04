@@ -2679,5 +2679,32 @@
       "us",
       "cn"
     ]
+  },
+  "all-nodes-distance-k-in-binary-tree": {
+    "title": "All Nodes Distance K in Binary Tree",
+    "difficulty": "Medium",
+    "paid_only": false,
+    "available_on": [
+      "us",
+      "cn"
+    ]
+  },
+  "minimum-depth-of-binary-tree": {
+    "title": "Minimum Depth of Binary Tree",
+    "difficulty": "Easy",
+    "paid_only": false,
+    "available_on": [
+      "us",
+      "cn"
+    ]
+  },
+  "palindrome-linked-list": {
+    "title": "Palindrome Linked List",
+    "difficulty": "Easy",
+    "paid_only": false,
+    "available_on": [
+      "us",
+      "cn"
+    ]
   }
 }
