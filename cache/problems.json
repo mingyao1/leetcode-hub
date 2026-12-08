@@ -2724,5 +2724,23 @@
       "us",
       "cn"
     ]
+  },
+  "design-underground-system": {
+    "title": "Design Underground System",
+    "difficulty": "Medium",
+    "paid_only": false,
+    "available_on": [
+      "us",
+      "cn"
+    ]
+  },
+  "combination-sum-iv": {
+    "title": "Combination Sum IV",
+    "difficulty": "Medium",
+    "paid_only": false,
+    "available_on": [
+      "us",
+      "cn"
+    ]
   }
 }
