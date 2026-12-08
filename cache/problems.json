@@ -2706,5 +2706,23 @@
       "us",
       "cn"
     ]
+  },
+  "design-hashmap": {
+    "title": "Design HashMap",
+    "difficulty": "Easy",
+    "paid_only": false,
+    "available_on": [
+      "us",
+      "cn"
+    ]
+  },
+  "design-hashset": {
+    "title": "Design HashSet",
+    "difficulty": "Easy",
+    "paid_only": false,
+    "available_on": [
+      "us",
+      "cn"
+    ]
   }
 }
