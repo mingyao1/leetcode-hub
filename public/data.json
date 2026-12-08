@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T11:27:43.882821Z",
+  "generated_at": "2026-12-08T00:45:34.993009Z",
   "timezone": "America/New_York",
   "daily": {
-    "date": "2026-12-07",
-    "title": "Minimum Number of Food Buckets to Feed the Hamsters",
-    "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+    "date": "2026-12-08",
+    "title": "Minimum Average Difference",
+    "slug": "minimum-average-difference",
     "difficulty": "Medium",
-    "url": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/"
+    "url": "https://leetcode.com/problems/minimum-average-difference/"
   },
   "users": [
     {
@@ -22,7 +22,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-07T11:27:43.882821Z",
+      "last_fetched": "2026-12-08T00:45:34.993009Z",
       "stale": false,
       "error": null
     },
@@ -39,7 +39,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-07T11:27:43.882821Z",
+      "last_fetched": "2026-12-08T00:45:34.993009Z",
       "stale": false,
       "error": null
     },
@@ -56,7 +56,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-07T11:27:43.882821Z",
+      "last_fetched": "2026-12-08T00:45:34.993009Z",
       "stale": false,
       "error": null
     },
@@ -73,7 +73,7 @@
       "streak": 0,
       "solved_last_7d": 53,
       "active_today": false,
-      "last_fetched": "2026-12-07T11:27:43.882821Z",
+      "last_fetched": "2026-12-08T00:45:34.993009Z",
       "stale": false,
       "error": null
     },
@@ -90,7 +90,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-07T11:27:43.882821Z",
+      "last_fetched": "2026-12-08T00:45:34.993009Z",
       "stale": false,
       "error": null
     },
@@ -107,7 +107,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-07T11:27:43.882821Z",
+      "last_fetched": "2026-12-08T00:45:34.993009Z",
       "stale": false,
       "error": null
     }
