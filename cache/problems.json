@@ -2742,5 +2742,14 @@
       "us",
       "cn"
     ]
+  },
+  "design-circular-queue": {
+    "title": "Design Circular Queue",
+    "difficulty": "Medium",
+    "paid_only": false,
+    "available_on": [
+      "us",
+      "cn"
+    ]
   }
 }

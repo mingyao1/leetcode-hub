@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T23:29:17.816762Z",
+  "generated_at": "2026-12-09T07:54:47.178999Z",
   "timezone": "America/New_York",
   "daily": {
-    "date": "2026-12-08",
-    "title": "Minimum Average Difference",
-    "slug": "minimum-average-difference",
-    "difficulty": "Medium",
-    "url": "https://leetcode.com/problems/minimum-average-difference/"
+    "date": "2026-12-09",
+    "title": "Match Substring After Replacement",
+    "slug": "match-substring-after-replacement",
+    "difficulty": "Hard",
+    "url": "https://leetcode.com/problems/match-substring-after-replacement/"
   },
   "users": [
     {
@@ -22,7 +22,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-08T23:29:17.816762Z",
+      "last_fetched": "2026-12-09T07:54:47.178999Z",
       "stale": false,
       "error": null
     },
@@ -39,7 +39,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-08T23:29:17.816762Z",
+      "last_fetched": "2026-12-09T07:54:47.178999Z",
       "stale": false,
       "error": null
     },
@@ -56,7 +56,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-08T23:29:17.816762Z",
+      "last_fetched": "2026-12-09T07:54:47.178999Z",
       "stale": false,
       "error": null
     },
@@ -66,14 +66,14 @@
       "region": "us",
       "solved": {
         "easy": 35,
-        "medium": 89,
-        "hard": 4,
-        "total": 128
+        "medium": 90,
+        "hard": 5,
+        "total": 130
       },
-      "streak": 1,
-      "solved_last_7d": 72,
+      "streak": 2,
+      "solved_last_7d": 71,
       "active_today": true,
-      "last_fetched": "2026-12-08T23:29:17.816762Z",
+      "last_fetched": "2026-12-09T07:54:47.178999Z",
       "stale": false,
       "error": null
     },
@@ -90,7 +90,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-08T23:29:17.816762Z",
+      "last_fetched": "2026-12-09T07:54:47.178999Z",
       "stale": false,
       "error": null
     },
@@ -106,13 +106,73 @@
       },
       "streak": 1,
       "solved_last_7d": 10,
-      "active_today": true,
-      "last_fetched": "2026-12-08T23:29:17.816762Z",
+      "active_today": false,
+      "last_fetched": "2026-12-09T07:54:47.178999Z",
       "stale": false,
       "error": null
     }
   ],
   "feed": [
+    {
+      "handle": "chuchu4708",
+      "display_name": "Chu",
+      "region": "us",
+      "slug": "corporate-flight-bookings",
+      "title": "Corporate Flight Bookings",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "url_us": "https://leetcode.com/problems/corporate-flight-bookings/",
+      "url_cn": "https://leetcode.cn/problems/corporate-flight-bookings/",
+      "timestamp": 1796799527
+    },
+    {
+      "handle": "chuchu4708",
+      "display_name": "Chu",
+      "region": "us",
+      "slug": "subarray-sum-equals-k",
+      "title": "Subarray Sum Equals K",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "url_us": "https://leetcode.com/problems/subarray-sum-equals-k/",
+      "url_cn": "https://leetcode.cn/problems/subarray-sum-equals-k/",
+      "timestamp": 1796798506
+    },
+    {
+      "handle": "chuchu4708",
+      "display_name": "Chu",
+      "region": "us",
+      "slug": "product-of-array-except-self",
+      "title": "Product of Array Except Self",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "url_us": "https://leetcode.com/problems/product-of-array-except-self/",
+      "url_cn": "https://leetcode.cn/problems/product-of-array-except-self/",
+      "timestamp": 1796794861
+    },
+    {
+      "handle": "chuchu4708",
+      "display_name": "Chu",
+      "region": "us",
+      "slug": "find-median-from-data-stream",
+      "title": "Find Median from Data Stream",
+      "difficulty": "Hard",
+      "paid_only": false,
+      "url_us": "https://leetcode.com/problems/find-median-from-data-stream/",
+      "url_cn": "https://leetcode.cn/problems/find-median-from-data-stream/",
+      "timestamp": 1796794155
+    },
+    {
+      "handle": "chuchu4708",
+      "display_name": "Chu",
+      "region": "us",
+      "slug": "design-circular-queue",
+      "title": "Design Circular Queue",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "url_us": "https://leetcode.com/problems/design-circular-queue/",
+      "url_cn": "https://leetcode.cn/problems/design-circular-queue/",
+      "timestamp": 1796791488
+    },
     {
       "handle": "chuchu4708",
       "display_name": "Chu",
