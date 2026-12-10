@@ -2751,5 +2751,14 @@
       "us",
       "cn"
     ]
+  },
+  "design-parking-system": {
+    "title": "Design Parking System",
+    "difficulty": "Easy",
+    "paid_only": false,
+    "available_on": [
+      "us",
+      "cn"
+    ]
   }
 }
