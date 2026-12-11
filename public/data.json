@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:43:53.066668Z",
+  "generated_at": "2026-12-11T21:53:41.932506Z",
   "timezone": "America/New_York",
   "daily": {
     "date": "2026-12-11",
@@ -22,7 +22,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-11T04:43:53.066668Z",
+      "last_fetched": "2026-12-11T21:53:41.932506Z",
       "stale": false,
       "error": null
     },
@@ -39,7 +39,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-11T04:43:53.066668Z",
+      "last_fetched": "2026-12-11T21:53:41.932506Z",
       "stale": false,
       "error": null
     },
@@ -56,7 +56,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-11T04:43:53.066668Z",
+      "last_fetched": "2026-12-11T21:53:41.932506Z",
       "stale": false,
       "error": null
     },
@@ -66,14 +66,14 @@
       "region": "us",
       "solved": {
         "easy": 36,
-        "medium": 91,
+        "medium": 92,
         "hard": 5,
-        "total": 132
+        "total": 133
       },
-      "streak": 3,
+      "streak": 4,
       "solved_last_7d": 70,
       "active_today": true,
-      "last_fetched": "2026-12-11T04:43:53.066668Z",
+      "last_fetched": "2026-12-11T21:53:41.932506Z",
       "stale": false,
       "error": null
     },
@@ -90,7 +90,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-11T04:43:53.066668Z",
+      "last_fetched": "2026-12-11T21:53:41.932506Z",
       "stale": false,
       "error": null
     },
@@ -107,12 +107,24 @@
       "streak": 0,
       "solved_last_7d": 10,
       "active_today": false,
-      "last_fetched": "2026-12-11T04:43:53.066668Z",
+      "last_fetched": "2026-12-11T21:53:41.932506Z",
       "stale": false,
       "error": null
     }
   ],
   "feed": [
+    {
+      "handle": "chuchu4708",
+      "display_name": "Chu",
+      "region": "us",
+      "slug": "encode-and-decode-tinyurl",
+      "title": "Encode and Decode TinyURL",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "url_us": "https://leetcode.com/problems/encode-and-decode-tinyurl/",
+      "url_cn": "https://leetcode.cn/problems/encode-and-decode-tinyurl/",
+      "timestamp": 1796968984
+    },
     {
       "handle": "chuchu4708",
       "display_name": "Chu",

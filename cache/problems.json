@@ -2760,5 +2760,14 @@
       "us",
       "cn"
     ]
+  },
+  "encode-and-decode-tinyurl": {
+    "title": "Encode and Decode TinyURL",
+    "difficulty": "Medium",
+    "paid_only": false,
+    "available_on": [
+      "us",
+      "cn"
+    ]
   }
 }
