@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T08:44:42.434047Z",
+  "generated_at": "2026-12-15T06:31:52.943543Z",
   "timezone": "America/New_York",
   "daily": {
-    "date": "2026-12-14",
-    "title": "Count Fertile Pyramids in a Land",
-    "slug": "count-fertile-pyramids-in-a-land",
-    "difficulty": "Hard",
-    "url": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/"
+    "date": "2026-12-15",
+    "title": "Find All Groups of Farmland",
+    "slug": "find-all-groups-of-farmland",
+    "difficulty": "Medium",
+    "url": "https://leetcode.com/problems/find-all-groups-of-farmland/"
   },
   "users": [
     {
@@ -22,7 +22,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-14T08:44:42.434047Z",
+      "last_fetched": "2026-12-15T06:31:52.943543Z",
       "stale": false,
       "error": null
     },
@@ -39,7 +39,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-14T08:44:42.434047Z",
+      "last_fetched": "2026-12-15T06:31:52.943543Z",
       "stale": false,
       "error": null
     },
@@ -56,7 +56,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-14T08:44:42.434047Z",
+      "last_fetched": "2026-12-15T06:31:52.943543Z",
       "stale": false,
       "error": null
     },
@@ -66,14 +66,14 @@
       "region": "us",
       "solved": {
         "easy": 36,
-        "medium": 95,
+        "medium": 97,
         "hard": 6,
-        "total": 137
+        "total": 139
       },
-      "streak": 1,
-      "solved_last_7d": 83,
+      "streak": 2,
+      "solved_last_7d": 75,
       "active_today": true,
-      "last_fetched": "2026-12-14T08:44:42.434047Z",
+      "last_fetched": "2026-12-15T06:31:52.943543Z",
       "stale": false,
       "error": null
     },
@@ -90,7 +90,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-14T08:44:42.434047Z",
+      "last_fetched": "2026-12-15T06:31:52.943543Z",
       "stale": false,
       "error": null
     },
@@ -105,14 +105,98 @@
         "total": 118
       },
       "streak": 0,
-      "solved_last_7d": 10,
+      "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-14T08:44:42.434047Z",
+      "last_fetched": "2026-12-15T06:31:52.943543Z",
       "stale": false,
       "error": null
     }
   ],
   "feed": [
+    {
+      "handle": "chuchu4708",
+      "display_name": "Chu",
+      "region": "us",
+      "slug": "course-schedule",
+      "title": "Course Schedule",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "url_us": "https://leetcode.com/problems/course-schedule/",
+      "url_cn": "https://leetcode.cn/problems/course-schedule/",
+      "timestamp": 1797311354
+    },
+    {
+      "handle": "chuchu4708",
+      "display_name": "Chu",
+      "region": "us",
+      "slug": "number-of-islands",
+      "title": "Number of Islands",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "url_us": "https://leetcode.com/problems/number-of-islands/",
+      "url_cn": "https://leetcode.cn/problems/number-of-islands/",
+      "timestamp": 1797307589
+    },
+    {
+      "handle": "chuchu4708",
+      "display_name": "Chu",
+      "region": "us",
+      "slug": "kth-smallest-element-in-a-bst",
+      "title": "Kth Smallest Element in a BST",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "url_us": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+      "url_cn": "https://leetcode.cn/problems/kth-smallest-element-in-a-bst/",
+      "timestamp": 1797307395
+    },
+    {
+      "handle": "chuchu4708",
+      "display_name": "Chu",
+      "region": "us",
+      "slug": "lowest-common-ancestor-of-a-binary-tree",
+      "title": "Lowest Common Ancestor of a Binary Tree",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "url_us": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/",
+      "url_cn": "https://leetcode.cn/problems/lowest-common-ancestor-of-a-binary-tree/",
+      "timestamp": 1797306504
+    },
+    {
+      "handle": "chuchu4708",
+      "display_name": "Chu",
+      "region": "us",
+      "slug": "validate-binary-search-tree",
+      "title": "Validate Binary Search Tree",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "url_us": "https://leetcode.com/problems/validate-binary-search-tree/",
+      "url_cn": "https://leetcode.cn/problems/validate-binary-search-tree/",
+      "timestamp": 1797305696
+    },
+    {
+      "handle": "chuchu4708",
+      "display_name": "Chu",
+      "region": "us",
+      "slug": "binary-tree-level-order-traversal",
+      "title": "Binary Tree Level Order Traversal",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "url_us": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+      "url_cn": "https://leetcode.cn/problems/binary-tree-level-order-traversal/",
+      "timestamp": 1797304917
+    },
+    {
+      "handle": "chuchu4708",
+      "display_name": "Chu",
+      "region": "us",
+      "slug": "design-twitter",
+      "title": "Design Twitter",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "url_us": "https://leetcode.com/problems/design-twitter/",
+      "url_cn": "https://leetcode.cn/problems/design-twitter/",
+      "timestamp": 1797302652
+    },
     {
       "handle": "chuchu4708",
       "display_name": "Chu",
