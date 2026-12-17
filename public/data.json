@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T22:19:57.439824Z",
+  "generated_at": "2026-12-17T02:46:50.327914Z",
   "timezone": "America/New_York",
   "daily": {
-    "date": "2026-12-16",
-    "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
-    "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+    "date": "2026-12-17",
+    "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+    "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
     "difficulty": "Medium",
-    "url": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/"
+    "url": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/"
   },
   "users": [
     {
@@ -22,9 +22,9 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-16T14:13:08.919951Z",
+      "last_fetched": "2026-12-17T02:46:50.327914Z",
       "stale": false,
-      "error": "HTTP 503: <!DOCTYPE html>\n<html lang=\"en\">\n\n\n\n\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <link rel=\"shortcut icon\" href=\"\nhttps://assets.leetcode.com/static_assets/public/icons/favicon.ico\" type=\"image/x-icon\" />\n    <title>LeetCode</title>\n    <style>\n        :root {\n            --background-color: #00000074;\n            --primary-text-color: #F5F5F5;\n            --secondary-text-color: rgba(255, 255, 255, 0.60);\n            --reverse"
+      "error": null
     },
     {
       "display_name": "Eddie",
@@ -39,7 +39,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-16T22:19:57.439824Z",
+      "last_fetched": "2026-12-17T02:46:50.327914Z",
       "stale": false,
       "error": null
     },
@@ -56,9 +56,9 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-16T14:13:08.919951Z",
+      "last_fetched": "2026-12-17T02:46:50.327914Z",
       "stale": false,
-      "error": "HTTP 503: <!DOCTYPE html>\n<html lang=\"en\">\n\n\n\n\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <link rel=\"shortcut icon\" href=\"\nhttps://assets.leetcode.com/static_assets/public/icons/favicon.ico\" type=\"image/x-icon\" />\n    <title>LeetCode</title>\n    <style>\n        :root {\n            --background-color: #00000074;\n            --primary-text-color: #F5F5F5;\n            --secondary-text-color: rgba(255, 255, 255, 0.60);\n            --reverse"
+      "error": null
     },
     {
       "display_name": "Chu",
@@ -70,12 +70,12 @@
         "hard": 6,
         "total": 139
       },
-      "streak": 2,
-      "solved_last_7d": 54,
-      "active_today": false,
-      "last_fetched": "2026-12-16T14:13:08.919951Z",
+      "streak": 3,
+      "solved_last_7d": 63,
+      "active_today": true,
+      "last_fetched": "2026-12-17T02:46:50.327914Z",
       "stale": false,
-      "error": "HTTP 503: <!DOCTYPE html>\n<html lang=\"en\">\n\n\n\n\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <link rel=\"shortcut icon\" href=\"\nhttps://assets.leetcode.com/static_assets/public/icons/favicon.ico\" type=\"image/x-icon\" />\n    <title>LeetCode</title>\n    <style>\n        :root {\n            --background-color: #00000074;\n            --primary-text-color: #F5F5F5;\n            --secondary-text-color: rgba(255, 255, 255, 0.60);\n            --reverse"
+      "error": null
     },
     {
       "display_name": "Justin",
@@ -90,9 +90,9 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-16T14:13:08.919951Z",
+      "last_fetched": "2026-12-17T02:46:50.327914Z",
       "stale": false,
-      "error": "HTTP 503: <!DOCTYPE html>\n<html lang=\"en\">\n\n\n\n\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <link rel=\"shortcut icon\" href=\"\nhttps://assets.leetcode.com/static_assets/public/icons/favicon.ico\" type=\"image/x-icon\" />\n    <title>LeetCode</title>\n    <style>\n        :root {\n            --background-color: #00000074;\n            --primary-text-color: #F5F5F5;\n            --secondary-text-color: rgba(255, 255, 255, 0.60);\n            --reverse"
+      "error": null
     },
     {
       "display_name": "CX_Real",
@@ -107,12 +107,48 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-16T14:13:08.919951Z",
+      "last_fetched": "2026-12-17T02:46:50.327914Z",
       "stale": false,
-      "error": "HTTP 503: <!DOCTYPE html>\n<html lang=\"en\">\n\n\n\n\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <link rel=\"shortcut icon\" href=\"\nhttps://assets.leetcode.com/static_assets/public/icons/favicon.ico\" type=\"image/x-icon\" />\n    <title>LeetCode</title>\n    <style>\n        :root {\n            --background-color: #00000074;\n            --primary-text-color: #F5F5F5;\n            --secondary-text-color: rgba(255, 255, 255, 0.60);\n            --reverse"
+      "error": null
     }
   ],
   "feed": [
+    {
+      "handle": "chuchu4708",
+      "display_name": "Chu",
+      "region": "us",
+      "slug": "number-of-recent-calls",
+      "title": "Number of Recent Calls",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "url_us": "https://leetcode.com/problems/number-of-recent-calls/",
+      "url_cn": "https://leetcode.cn/problems/number-of-recent-calls/",
+      "timestamp": 1797455324
+    },
+    {
+      "handle": "chuchu4708",
+      "display_name": "Chu",
+      "region": "us",
+      "slug": "encode-and-decode-tinyurl",
+      "title": "Encode and Decode TinyURL",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "url_us": "https://leetcode.com/problems/encode-and-decode-tinyurl/",
+      "url_cn": "https://leetcode.cn/problems/encode-and-decode-tinyurl/",
+      "timestamp": 1797454496
+    },
+    {
+      "handle": "chuchu4708",
+      "display_name": "Chu",
+      "region": "us",
+      "slug": "design-parking-system",
+      "title": "Design Parking System",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "url_us": "https://leetcode.com/problems/design-parking-system/",
+      "url_cn": "https://leetcode.cn/problems/design-parking-system/",
+      "timestamp": 1797453714
+    },
     {
       "handle": "chuchu4708",
       "display_name": "Chu",
@@ -2056,18 +2092,6 @@
       "url_us": "https://leetcode.com/problems/palindrome-partitioning/",
       "url_cn": "https://leetcode.cn/problems/palindrome-partitioning/",
       "timestamp": 1794895074
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "generate-parentheses",
-      "title": "Generate Parentheses",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/generate-parentheses/",
-      "url_cn": "https://leetcode.cn/problems/generate-parentheses/",
-      "timestamp": 1794870715
     }
   ]
 }
