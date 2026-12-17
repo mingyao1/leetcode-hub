@@ -2778,5 +2778,14 @@
       "us",
       "cn"
     ]
+  },
+  "linked-list-cycle-ii": {
+    "title": "Linked List Cycle II",
+    "difficulty": "Medium",
+    "paid_only": false,
+    "available_on": [
+      "us",
+      "cn"
+    ]
   }
 }
