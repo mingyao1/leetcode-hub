@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:13:58.864296Z",
+  "generated_at": "2026-12-19T06:56:15.740279Z",
   "timezone": "America/New_York",
   "daily": {
     "date": "2026-12-19",
@@ -22,7 +22,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-19T01:13:58.864296Z",
+      "last_fetched": "2026-12-19T06:56:15.740279Z",
       "stale": false,
       "error": null
     },
@@ -39,7 +39,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-19T01:13:58.864296Z",
+      "last_fetched": "2026-12-19T06:56:15.740279Z",
       "stale": false,
       "error": null
     },
@@ -56,7 +56,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-19T01:13:58.864296Z",
+      "last_fetched": "2026-12-19T06:56:15.740279Z",
       "stale": false,
       "error": null
     },
@@ -73,7 +73,7 @@
       "streak": 0,
       "solved_last_7d": 40,
       "active_today": false,
-      "last_fetched": "2026-12-19T01:13:58.864296Z",
+      "last_fetched": "2026-12-19T06:56:15.740279Z",
       "stale": false,
       "error": null
     },
@@ -90,7 +90,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-19T01:13:58.864296Z",
+      "last_fetched": "2026-12-19T06:56:15.740279Z",
       "stale": false,
       "error": null
     },
@@ -104,10 +104,10 @@
         "hard": 15,
         "total": 120
       },
-      "streak": 2,
+      "streak": 0,
       "solved_last_7d": 6,
       "active_today": false,
-      "last_fetched": "2026-12-19T01:13:58.864296Z",
+      "last_fetched": "2026-12-19T06:56:15.740279Z",
       "stale": false,
       "error": null
     }
