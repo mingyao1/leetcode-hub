@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:12:01.672090Z",
+  "generated_at": "2026-12-19T23:59:39.413897Z",
   "timezone": "America/New_York",
   "daily": {
     "date": "2026-12-19",
@@ -22,7 +22,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-19T21:12:01.672090Z",
+      "last_fetched": "2026-12-19T23:59:39.413897Z",
       "stale": false,
       "error": null
     },
@@ -39,7 +39,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-19T21:12:01.672090Z",
+      "last_fetched": "2026-12-19T23:59:39.413897Z",
       "stale": false,
       "error": null
     },
@@ -56,7 +56,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-19T21:12:01.672090Z",
+      "last_fetched": "2026-12-19T23:59:39.413897Z",
       "stale": false,
       "error": null
     },
@@ -73,7 +73,7 @@
       "streak": 0,
       "solved_last_7d": 40,
       "active_today": false,
-      "last_fetched": "2026-12-19T21:12:01.672090Z",
+      "last_fetched": "2026-12-19T23:59:39.413897Z",
       "stale": false,
       "error": null
     },
@@ -90,7 +90,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-19T21:12:01.672090Z",
+      "last_fetched": "2026-12-19T23:59:39.413897Z",
       "stale": false,
       "error": null
     },
@@ -107,7 +107,7 @@
       "streak": 0,
       "solved_last_7d": 6,
       "active_today": false,
-      "last_fetched": "2026-12-19T21:12:01.672090Z",
+      "last_fetched": "2026-12-19T23:59:39.413897Z",
       "stale": false,
       "error": null
     }
@@ -2068,18 +2068,6 @@
       "url_us": "https://leetcode.com/problems/product-of-array-except-self/",
       "url_cn": "https://leetcode.cn/problems/product-of-array-except-self/",
       "timestamp": 1795144469
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "find-pivot-index",
-      "title": "Find Pivot Index",
-      "difficulty": "Easy",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/find-pivot-index/",
-      "url_cn": "https://leetcode.cn/problems/find-pivot-index/",
-      "timestamp": 1795122756
     }
   ]
 }
