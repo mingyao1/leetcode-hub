@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T23:59:39.413897Z",
+  "generated_at": "2026-12-20T04:50:30.792620Z",
   "timezone": "America/New_York",
   "daily": {
-    "date": "2026-12-19",
-    "title": "Check If String Is a Prefix of Array",
-    "slug": "check-if-string-is-a-prefix-of-array",
-    "difficulty": "Easy",
-    "url": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/"
+    "date": "2026-12-20",
+    "title": "Sum of Subarray Ranges",
+    "slug": "sum-of-subarray-ranges",
+    "difficulty": "Medium",
+    "url": "https://leetcode.com/problems/sum-of-subarray-ranges/"
   },
   "users": [
     {
@@ -22,7 +22,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-19T23:59:39.413897Z",
+      "last_fetched": "2026-12-20T04:50:30.792620Z",
       "stale": false,
       "error": null
     },
@@ -39,7 +39,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-19T23:59:39.413897Z",
+      "last_fetched": "2026-12-20T04:50:30.792620Z",
       "stale": false,
       "error": null
     },
@@ -56,7 +56,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-19T23:59:39.413897Z",
+      "last_fetched": "2026-12-20T04:50:30.792620Z",
       "stale": false,
       "error": null
     },
@@ -73,7 +73,7 @@
       "streak": 0,
       "solved_last_7d": 40,
       "active_today": false,
-      "last_fetched": "2026-12-19T23:59:39.413897Z",
+      "last_fetched": "2026-12-20T04:50:30.792620Z",
       "stale": false,
       "error": null
     },
@@ -90,7 +90,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-19T23:59:39.413897Z",
+      "last_fetched": "2026-12-20T04:50:30.792620Z",
       "stale": false,
       "error": null
     },
@@ -107,7 +107,7 @@
       "streak": 0,
       "solved_last_7d": 6,
       "active_today": false,
-      "last_fetched": "2026-12-19T23:59:39.413897Z",
+      "last_fetched": "2026-12-20T04:50:30.792620Z",
       "stale": false,
       "error": null
     }
@@ -2032,42 +2032,6 @@
       "url_us": "https://leetcode.com/problems/corporate-flight-bookings/",
       "url_cn": "https://leetcode.cn/problems/corporate-flight-bookings/",
       "timestamp": 1795154176
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "continuous-subarray-sum",
-      "title": "Continuous Subarray Sum",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/continuous-subarray-sum/",
-      "url_cn": "https://leetcode.cn/problems/continuous-subarray-sum/",
-      "timestamp": 1795147271
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "contiguous-array",
-      "title": "Contiguous Array",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/contiguous-array/",
-      "url_cn": "https://leetcode.cn/problems/contiguous-array/",
-      "timestamp": 1795145690
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "product-of-array-except-self",
-      "title": "Product of Array Except Self",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/product-of-array-except-self/",
-      "url_cn": "https://leetcode.cn/problems/product-of-array-except-self/",
-      "timestamp": 1795144469
     }
   ]
 }
