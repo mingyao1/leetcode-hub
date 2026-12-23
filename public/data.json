@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T21:54:21.600666Z",
+  "generated_at": "2026-12-23T02:14:06.689244Z",
   "timezone": "America/New_York",
   "daily": {
-    "date": "2026-12-22",
-    "title": "Minimum Deletions for At Most K Distinct Characters",
-    "slug": "minimum-deletions-for-at-most-k-distinct-characters",
-    "difficulty": "Easy",
-    "url": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/"
+    "date": "2026-12-23",
+    "title": "Total Appeal of A String",
+    "slug": "total-appeal-of-a-string",
+    "difficulty": "Hard",
+    "url": "https://leetcode.com/problems/total-appeal-of-a-string/"
   },
   "users": [
     {
@@ -22,7 +22,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-22T21:54:21.600666Z",
+      "last_fetched": "2026-12-23T02:14:06.689244Z",
       "stale": false,
       "error": null
     },
@@ -39,7 +39,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-22T21:54:21.600666Z",
+      "last_fetched": "2026-12-23T02:14:06.689244Z",
       "stale": false,
       "error": null
     },
@@ -56,7 +56,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-22T21:54:21.600666Z",
+      "last_fetched": "2026-12-23T02:14:06.689244Z",
       "stale": false,
       "error": null
     },
@@ -73,7 +73,7 @@
       "streak": 2,
       "solved_last_7d": 14,
       "active_today": false,
-      "last_fetched": "2026-12-22T21:54:21.600666Z",
+      "last_fetched": "2026-12-23T02:14:06.689244Z",
       "stale": false,
       "error": null
     },
@@ -90,7 +90,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-22T21:54:21.600666Z",
+      "last_fetched": "2026-12-23T02:14:06.689244Z",
       "stale": false,
       "error": null
     },
@@ -107,7 +107,7 @@
       "streak": 0,
       "solved_last_7d": 6,
       "active_today": false,
-      "last_fetched": "2026-12-22T21:54:21.600666Z",
+      "last_fetched": "2026-12-23T02:14:06.689244Z",
       "stale": false,
       "error": null
     }
@@ -1936,18 +1936,6 @@
       "url_us": "https://leetcode.com/problems/find-k-closest-elements/",
       "url_cn": "https://leetcode.cn/problems/find-k-closest-elements/",
       "timestamp": 1795412115
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "search-a-2d-matrix-ii",
-      "title": "Search a 2D Matrix II",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/search-a-2d-matrix-ii/",
-      "url_cn": "https://leetcode.cn/problems/search-a-2d-matrix-ii/",
-      "timestamp": 1795399199
     }
   ]
 }
