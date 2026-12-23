@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:32:46.006509Z",
+  "generated_at": "2026-12-23T21:32:46.638848Z",
   "timezone": "America/New_York",
   "daily": {
     "date": "2026-12-23",
@@ -22,7 +22,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-23T16:32:46.006509Z",
+      "last_fetched": "2026-12-23T21:32:46.638848Z",
       "stale": false,
       "error": null
     },
@@ -39,7 +39,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-23T16:32:46.006509Z",
+      "last_fetched": "2026-12-23T21:32:46.638848Z",
       "stale": false,
       "error": null
     },
@@ -56,7 +56,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-23T16:32:46.006509Z",
+      "last_fetched": "2026-12-23T21:32:46.638848Z",
       "stale": false,
       "error": null
     },
@@ -73,7 +73,7 @@
       "streak": 0,
       "solved_last_7d": 5,
       "active_today": false,
-      "last_fetched": "2026-12-23T16:32:46.006509Z",
+      "last_fetched": "2026-12-23T21:32:46.638848Z",
       "stale": false,
       "error": null
     },
@@ -90,7 +90,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-23T16:32:46.006509Z",
+      "last_fetched": "2026-12-23T21:32:46.638848Z",
       "stale": false,
       "error": null
     },
@@ -107,7 +107,7 @@
       "streak": 0,
       "solved_last_7d": 5,
       "active_today": false,
-      "last_fetched": "2026-12-23T16:32:46.006509Z",
+      "last_fetched": "2026-12-23T21:32:46.638848Z",
       "stale": false,
       "error": null
     }
@@ -1720,42 +1720,6 @@
       "url_us": "https://leetcode.com/problems/maximum-width-of-binary-tree/",
       "url_cn": "https://leetcode.cn/problems/maximum-width-of-binary-tree/",
       "timestamp": 1795473345
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "binary-tree-zigzag-level-order-traversal",
-      "title": "Binary Tree Zigzag Level Order Traversal",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/",
-      "url_cn": "https://leetcode.cn/problems/binary-tree-zigzag-level-order-traversal/",
-      "timestamp": 1795466809
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "binary-tree-level-order-traversal",
-      "title": "Binary Tree Level Order Traversal",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
-      "url_cn": "https://leetcode.cn/problems/binary-tree-level-order-traversal/",
-      "timestamp": 1795465822
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "find-the-duplicate-number",
-      "title": "Find the Duplicate Number",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/find-the-duplicate-number/",
-      "url_cn": "https://leetcode.cn/problems/find-the-duplicate-number/",
-      "timestamp": 1795464292
     }
   ]
 }
