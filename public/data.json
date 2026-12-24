@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T21:32:46.638848Z",
+  "generated_at": "2026-12-24T01:52:14.813478Z",
   "timezone": "America/New_York",
   "daily": {
-    "date": "2026-12-23",
-    "title": "Total Appeal of A String",
-    "slug": "total-appeal-of-a-string",
-    "difficulty": "Hard",
-    "url": "https://leetcode.com/problems/total-appeal-of-a-string/"
+    "date": "2026-12-24",
+    "title": "Bulb Switcher",
+    "slug": "bulb-switcher",
+    "difficulty": "Medium",
+    "url": "https://leetcode.com/problems/bulb-switcher/"
   },
   "users": [
     {
@@ -22,7 +22,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-23T21:32:46.638848Z",
+      "last_fetched": "2026-12-24T01:52:14.813478Z",
       "stale": false,
       "error": null
     },
@@ -39,7 +39,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-23T21:32:46.638848Z",
+      "last_fetched": "2026-12-24T01:52:14.813478Z",
       "stale": false,
       "error": null
     },
@@ -56,7 +56,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-23T21:32:46.638848Z",
+      "last_fetched": "2026-12-24T01:52:14.813478Z",
       "stale": false,
       "error": null
     },
@@ -73,7 +73,7 @@
       "streak": 0,
       "solved_last_7d": 5,
       "active_today": false,
-      "last_fetched": "2026-12-23T21:32:46.638848Z",
+      "last_fetched": "2026-12-24T01:52:14.813478Z",
       "stale": false,
       "error": null
     },
@@ -90,7 +90,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-23T21:32:46.638848Z",
+      "last_fetched": "2026-12-24T01:52:14.813478Z",
       "stale": false,
       "error": null
     },
@@ -107,7 +107,7 @@
       "streak": 0,
       "solved_last_7d": 5,
       "active_today": false,
-      "last_fetched": "2026-12-23T21:32:46.638848Z",
+      "last_fetched": "2026-12-24T01:52:14.813478Z",
       "stale": false,
       "error": null
     }
@@ -1696,30 +1696,6 @@
       "url_us": "https://leetcode.com/problems/subsets/",
       "url_cn": "https://leetcode.cn/problems/subsets/",
       "timestamp": 1795903424
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "product-of-array-except-self",
-      "title": "Product of Array Except Self",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/product-of-array-except-self/",
-      "url_cn": "https://leetcode.cn/problems/product-of-array-except-self/",
-      "timestamp": 1795474028
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "maximum-width-of-binary-tree",
-      "title": "Maximum Width of Binary Tree",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/maximum-width-of-binary-tree/",
-      "url_cn": "https://leetcode.cn/problems/maximum-width-of-binary-tree/",
-      "timestamp": 1795473345
     }
   ]
 }
