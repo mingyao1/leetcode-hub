@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T21:34:44.652714Z",
+  "generated_at": "2026-12-26T01:45:18.150081Z",
   "timezone": "America/New_York",
   "daily": {
-    "date": "2026-12-25",
-    "title": "Bulb Switcher II",
-    "slug": "bulb-switcher-ii",
-    "difficulty": "Medium",
-    "url": "https://leetcode.com/problems/bulb-switcher-ii/"
+    "date": "2026-12-26",
+    "title": "Toggle Light Bulbs",
+    "slug": "toggle-light-bulbs",
+    "difficulty": "Easy",
+    "url": "https://leetcode.com/problems/toggle-light-bulbs/"
   },
   "users": [
     {
@@ -22,7 +22,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-25T21:34:44.652714Z",
+      "last_fetched": "2026-12-26T01:45:18.150081Z",
       "stale": false,
       "error": null
     },
@@ -39,7 +39,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-25T21:34:44.652714Z",
+      "last_fetched": "2026-12-26T01:45:18.150081Z",
       "stale": false,
       "error": null
     },
@@ -56,7 +56,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-25T21:34:44.652714Z",
+      "last_fetched": "2026-12-26T01:45:18.150081Z",
       "stale": false,
       "error": null
     },
@@ -73,7 +73,7 @@
       "streak": 0,
       "solved_last_7d": 5,
       "active_today": false,
-      "last_fetched": "2026-12-25T21:34:44.652714Z",
+      "last_fetched": "2026-12-26T01:45:18.150081Z",
       "stale": false,
       "error": null
     },
@@ -90,7 +90,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-25T21:34:44.652714Z",
+      "last_fetched": "2026-12-26T01:45:18.150081Z",
       "stale": false,
       "error": null
     },
@@ -107,7 +107,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-25T21:34:44.652714Z",
+      "last_fetched": "2026-12-26T01:45:18.150081Z",
       "stale": false,
       "error": null
     }
