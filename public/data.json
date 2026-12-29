@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T21:06:53.183536Z",
+  "generated_at": "2026-12-29T03:41:54.187765Z",
   "timezone": "America/New_York",
   "daily": {
-    "date": "2026-12-28",
-    "title": "Minimum Lights to Illuminate a Road",
-    "slug": "minimum-lights-to-illuminate-a-road",
-    "difficulty": "Medium",
-    "url": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/"
+    "date": "2026-12-29",
+    "title": "Maximum Profit from Valid Topological Order in DAG",
+    "slug": "maximum-profit-from-valid-topological-order-in-dag",
+    "difficulty": "Hard",
+    "url": "https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/"
   },
   "users": [
     {
@@ -22,7 +22,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-28T21:06:53.183536Z",
+      "last_fetched": "2026-12-29T03:41:54.187765Z",
       "stale": false,
       "error": null
     },
@@ -39,7 +39,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-28T21:06:53.183536Z",
+      "last_fetched": "2026-12-29T03:41:54.187765Z",
       "stale": false,
       "error": null
     },
@@ -56,7 +56,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-28T21:06:53.183536Z",
+      "last_fetched": "2026-12-29T03:41:54.187765Z",
       "stale": false,
       "error": null
     },
@@ -73,7 +73,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-28T21:06:53.183536Z",
+      "last_fetched": "2026-12-29T03:41:54.187765Z",
       "stale": false,
       "error": null
     },
@@ -90,7 +90,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-28T21:06:53.183536Z",
+      "last_fetched": "2026-12-29T03:41:54.187765Z",
       "stale": false,
       "error": null
     },
@@ -109,7 +109,7 @@
       "active_today": false,
       "last_fetched": "2026-12-28T21:06:53.183536Z",
       "stale": false,
-      "error": null
+      "error": "HTTP 500: <!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <link type=\"text/css\" rel=\"stylesheet\" href=\"https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css\">\n  <script type=\"text/javascript\" src=\"https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js\"></script>\n  <script type=\"text/javascript\" src=\"https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js\"></script>\n  <link type=\"text/css\" "
     }
   ],
   "feed": [
@@ -1648,54 +1648,6 @@
       "url_us": "https://leetcode.com/problems/word-search/",
       "url_cn": "https://leetcode.cn/problems/word-search/",
       "timestamp": 1795990162
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "subsets-ii",
-      "title": "Subsets II",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/subsets-ii/",
-      "url_cn": "https://leetcode.cn/problems/subsets-ii/",
-      "timestamp": 1795905493
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "permutations",
-      "title": "Permutations",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/permutations/",
-      "url_cn": "https://leetcode.cn/problems/permutations/",
-      "timestamp": 1795904949
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "combinations",
-      "title": "Combinations",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/combinations/",
-      "url_cn": "https://leetcode.cn/problems/combinations/",
-      "timestamp": 1795904081
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "subsets",
-      "title": "Subsets",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/subsets/",
-      "url_cn": "https://leetcode.cn/problems/subsets/",
-      "timestamp": 1795903424
     }
   ]
 }
