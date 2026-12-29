@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:41:54.187765Z",
+  "generated_at": "2026-12-29T12:23:22.189642Z",
   "timezone": "America/New_York",
   "daily": {
     "date": "2026-12-29",
@@ -22,7 +22,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-29T03:41:54.187765Z",
+      "last_fetched": "2026-12-29T12:23:22.189642Z",
       "stale": false,
       "error": null
     },
@@ -39,7 +39,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-29T03:41:54.187765Z",
+      "last_fetched": "2026-12-29T12:23:22.189642Z",
       "stale": false,
       "error": null
     },
@@ -56,7 +56,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-29T03:41:54.187765Z",
+      "last_fetched": "2026-12-29T12:23:22.189642Z",
       "stale": false,
       "error": null
     },
@@ -73,7 +73,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-29T03:41:54.187765Z",
+      "last_fetched": "2026-12-29T12:23:22.189642Z",
       "stale": false,
       "error": null
     },
@@ -90,7 +90,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-29T03:41:54.187765Z",
+      "last_fetched": "2026-12-29T12:23:22.189642Z",
       "stale": false,
       "error": null
     },
@@ -107,9 +107,9 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-28T21:06:53.183536Z",
+      "last_fetched": "2026-12-29T12:23:22.189642Z",
       "stale": false,
-      "error": "HTTP 500: <!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <link type=\"text/css\" rel=\"stylesheet\" href=\"https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css\">\n  <script type=\"text/javascript\" src=\"https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js\"></script>\n  <script type=\"text/javascript\" src=\"https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js\"></script>\n  <link type=\"text/css\" "
+      "error": null
     }
   ],
   "feed": [
