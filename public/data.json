@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T01:34:52.972668Z",
+  "generated_at": "2026-12-30T08:39:01.280165Z",
   "timezone": "America/New_York",
   "daily": {
     "date": "2026-12-30",
@@ -22,7 +22,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-30T01:34:52.972668Z",
+      "last_fetched": "2026-12-30T08:39:01.280165Z",
       "stale": false,
       "error": null
     },
@@ -39,7 +39,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-30T01:34:52.972668Z",
+      "last_fetched": "2026-12-30T08:39:01.280165Z",
       "stale": false,
       "error": null
     },
@@ -56,7 +56,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-30T01:34:52.972668Z",
+      "last_fetched": "2026-12-30T08:39:01.280165Z",
       "stale": false,
       "error": null
     },
@@ -73,7 +73,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-30T01:34:52.972668Z",
+      "last_fetched": "2026-12-30T08:39:01.280165Z",
       "stale": false,
       "error": null
     },
@@ -90,7 +90,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-30T01:34:52.972668Z",
+      "last_fetched": "2026-12-30T08:39:01.280165Z",
       "stale": false,
       "error": null
     },
@@ -107,7 +107,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-30T01:34:52.972668Z",
+      "last_fetched": "2026-12-30T08:39:01.280165Z",
       "stale": false,
       "error": null
     }
@@ -1552,54 +1552,6 @@
       "url_us": "https://leetcode.com/problems/product-of-array-except-self/",
       "url_cn": "https://leetcode.cn/problems/product-of-array-except-self/",
       "timestamp": 1796167524
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "product-of-array-except-self",
-      "title": "Product of Array Except Self",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/product-of-array-except-self/",
-      "url_cn": "https://leetcode.cn/problems/product-of-array-except-self/",
-      "timestamp": 1796018976
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "find-pivot-index",
-      "title": "Find Pivot Index",
-      "difficulty": "Easy",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/find-pivot-index/",
-      "url_cn": "https://leetcode.cn/problems/find-pivot-index/",
-      "timestamp": 1796018001
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "matrix-block-sum",
-      "title": "Matrix Block Sum",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/matrix-block-sum/",
-      "url_cn": "https://leetcode.cn/problems/matrix-block-sum/",
-      "timestamp": 1796017485
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "different-ways-to-add-parentheses",
-      "title": "Different Ways to Add Parentheses",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/different-ways-to-add-parentheses/",
-      "url_cn": "https://leetcode.cn/problems/different-ways-to-add-parentheses/",
-      "timestamp": 1796016699
     }
   ]
 }
