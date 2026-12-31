@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T22:45:05.279294Z",
+  "generated_at": "2026-12-31T03:40:01.113050Z",
   "timezone": "America/New_York",
   "daily": {
-    "date": "2026-12-30",
-    "title": "Kth Distinct String in an Array",
-    "slug": "kth-distinct-string-in-an-array",
+    "date": "2026-12-31",
+    "title": "Find Center of Star Graph",
+    "slug": "find-center-of-star-graph",
     "difficulty": "Easy",
-    "url": "https://leetcode.com/problems/kth-distinct-string-in-an-array/"
+    "url": "https://leetcode.com/problems/find-center-of-star-graph/"
   },
   "users": [
     {
@@ -14,15 +14,15 @@
       "handle": "mingyaol",
       "region": "us",
       "solved": {
-        "easy": 37,
+        "easy": 38,
         "medium": 74,
         "hard": 14,
-        "total": 125
+        "total": 126
       },
-      "streak": 0,
-      "solved_last_7d": 0,
-      "active_today": false,
-      "last_fetched": "2026-12-30T22:45:05.279294Z",
+      "streak": 1,
+      "solved_last_7d": 1,
+      "active_today": true,
+      "last_fetched": "2026-12-31T03:40:01.113050Z",
       "stale": false,
       "error": null
     },
@@ -39,7 +39,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-30T22:45:05.279294Z",
+      "last_fetched": "2026-12-31T03:40:01.113050Z",
       "stale": false,
       "error": null
     },
@@ -56,7 +56,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-30T22:45:05.279294Z",
+      "last_fetched": "2026-12-31T03:40:01.113050Z",
       "stale": false,
       "error": null
     },
@@ -73,7 +73,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-30T22:45:05.279294Z",
+      "last_fetched": "2026-12-31T03:40:01.113050Z",
       "stale": false,
       "error": null
     },
@@ -90,7 +90,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-30T22:45:05.279294Z",
+      "last_fetched": "2026-12-31T03:40:01.113050Z",
       "stale": false,
       "error": null
     },
@@ -107,12 +107,24 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-30T22:45:05.279294Z",
+      "last_fetched": "2026-12-31T03:40:01.113050Z",
       "stale": false,
       "error": null
     }
   ],
   "feed": [
+    {
+      "handle": "mingyaol",
+      "display_name": "Mingyao",
+      "region": "us",
+      "slug": "kth-distinct-string-in-an-array",
+      "title": "Kth Distinct String in an Array",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "url_us": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+      "url_cn": "https://leetcode.cn/problems/kth-distinct-string-in-an-array/",
+      "timestamp": 1798687294
+    },
     {
       "handle": "chuchu4708",
       "display_name": "Chu",

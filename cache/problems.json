@@ -2787,5 +2787,14 @@
       "us",
       "cn"
     ]
+  },
+  "kth-distinct-string-in-an-array": {
+    "title": "Kth Distinct String in an Array",
+    "difficulty": "Easy",
+    "paid_only": false,
+    "available_on": [
+      "us",
+      "cn"
+    ]
   }
 }
