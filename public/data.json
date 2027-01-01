@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T20:11:42.717476Z",
+  "generated_at": "2027-01-01T01:38:16.418563Z",
   "timezone": "America/New_York",
   "daily": {
-    "date": "2026-12-31",
-    "title": "Find Center of Star Graph",
-    "slug": "find-center-of-star-graph",
+    "date": "2027-01-01",
+    "title": "First Bad Version",
+    "slug": "first-bad-version",
     "difficulty": "Easy",
-    "url": "https://leetcode.com/problems/find-center-of-star-graph/"
+    "url": "https://leetcode.com/problems/first-bad-version/"
   },
   "users": [
     {
@@ -22,7 +22,7 @@
       "streak": 2,
       "solved_last_7d": 2,
       "active_today": true,
-      "last_fetched": "2026-12-31T20:11:42.717476Z",
+      "last_fetched": "2027-01-01T01:38:16.418563Z",
       "stale": false,
       "error": null
     },
@@ -39,7 +39,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-31T20:11:42.717476Z",
+      "last_fetched": "2027-01-01T01:38:16.418563Z",
       "stale": false,
       "error": null
     },
@@ -56,7 +56,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-31T20:11:42.717476Z",
+      "last_fetched": "2027-01-01T01:38:16.418563Z",
       "stale": false,
       "error": null
     },
@@ -73,7 +73,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-31T20:11:42.717476Z",
+      "last_fetched": "2027-01-01T01:38:16.418563Z",
       "stale": false,
       "error": null
     },
@@ -90,7 +90,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-31T20:11:42.717476Z",
+      "last_fetched": "2027-01-01T01:38:16.418563Z",
       "stale": false,
       "error": null
     },
@@ -107,7 +107,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2026-12-31T20:11:42.717476Z",
+      "last_fetched": "2027-01-01T01:38:16.418563Z",
       "stale": false,
       "error": null
     }
@@ -1516,54 +1516,6 @@
       "url_us": "https://leetcode.com/problems/corporate-flight-bookings/",
       "url_cn": "https://leetcode.cn/problems/corporate-flight-bookings/",
       "timestamp": 1796180504
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "subarray-sum-equals-k",
-      "title": "Subarray Sum Equals K",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/subarray-sum-equals-k/",
-      "url_cn": "https://leetcode.cn/problems/subarray-sum-equals-k/",
-      "timestamp": 1796168638
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "continuous-subarray-sum",
-      "title": "Continuous Subarray Sum",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/continuous-subarray-sum/",
-      "url_cn": "https://leetcode.cn/problems/continuous-subarray-sum/",
-      "timestamp": 1796168095
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "contiguous-array",
-      "title": "Contiguous Array",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/contiguous-array/",
-      "url_cn": "https://leetcode.cn/problems/contiguous-array/",
-      "timestamp": 1796167882
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "product-of-array-except-self",
-      "title": "Product of Array Except Self",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/product-of-array-except-self/",
-      "url_cn": "https://leetcode.cn/problems/product-of-array-except-self/",
-      "timestamp": 1796167524
     }
   ]
 }
