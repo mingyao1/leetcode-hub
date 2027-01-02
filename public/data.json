@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T18:08:49.968957Z",
+  "generated_at": "2027-01-02T00:06:47.010966Z",
   "timezone": "America/New_York",
   "daily": {
-    "date": "2027-01-01",
-    "title": "First Bad Version",
-    "slug": "first-bad-version",
+    "date": "2027-01-02",
+    "title": "Second Largest Digit in a String",
+    "slug": "second-largest-digit-in-a-string",
     "difficulty": "Easy",
-    "url": "https://leetcode.com/problems/first-bad-version/"
+    "url": "https://leetcode.com/problems/second-largest-digit-in-a-string/"
   },
   "users": [
     {
@@ -22,7 +22,7 @@
       "streak": 2,
       "solved_last_7d": 2,
       "active_today": false,
-      "last_fetched": "2027-01-01T18:08:49.968957Z",
+      "last_fetched": "2027-01-02T00:06:47.010966Z",
       "stale": false,
       "error": null
     },
@@ -39,7 +39,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2027-01-01T18:08:49.968957Z",
+      "last_fetched": "2027-01-02T00:06:47.010966Z",
       "stale": false,
       "error": null
     },
@@ -56,7 +56,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2027-01-01T18:08:49.968957Z",
+      "last_fetched": "2027-01-02T00:06:47.010966Z",
       "stale": false,
       "error": null
     },
@@ -73,7 +73,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2027-01-01T18:08:49.968957Z",
+      "last_fetched": "2027-01-02T00:06:47.010966Z",
       "stale": false,
       "error": null
     },
@@ -90,7 +90,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2027-01-01T18:08:49.968957Z",
+      "last_fetched": "2027-01-02T00:06:47.010966Z",
       "stale": false,
       "error": null
     },
@@ -107,7 +107,7 @@
       "streak": 0,
       "solved_last_7d": 0,
       "active_today": false,
-      "last_fetched": "2027-01-01T18:08:49.968957Z",
+      "last_fetched": "2027-01-02T00:06:47.010966Z",
       "stale": false,
       "error": null
     }
@@ -1276,90 +1276,6 @@
       "url_us": "https://leetcode.com/problems/find-the-duplicate-number/",
       "url_cn": "https://leetcode.cn/problems/find-the-duplicate-number/",
       "timestamp": 1796322897
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "add-two-numbers",
-      "title": "Add Two Numbers",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/add-two-numbers/",
-      "url_cn": "https://leetcode.cn/problems/add-two-numbers/",
-      "timestamp": 1796248613
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "find-minimum-in-rotated-sorted-array",
-      "title": "Find Minimum in Rotated Sorted Array",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
-      "url_cn": "https://leetcode.cn/problems/find-minimum-in-rotated-sorted-array/",
-      "timestamp": 1796248110
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "search-in-rotated-sorted-array",
-      "title": "Search in Rotated Sorted Array",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
-      "url_cn": "https://leetcode.cn/problems/search-in-rotated-sorted-array/",
-      "timestamp": 1796247036
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "search-a-2d-matrix-ii",
-      "title": "Search a 2D Matrix II",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/search-a-2d-matrix-ii/",
-      "url_cn": "https://leetcode.cn/problems/search-a-2d-matrix-ii/",
-      "timestamp": 1796243868
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "search-a-2d-matrix",
-      "title": "Search a 2D Matrix",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/search-a-2d-matrix/",
-      "url_cn": "https://leetcode.cn/problems/search-a-2d-matrix/",
-      "timestamp": 1796243776
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "longest-repeating-character-replacement",
-      "title": "Longest Repeating Character Replacement",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/longest-repeating-character-replacement/",
-      "url_cn": "https://leetcode.cn/problems/longest-repeating-character-replacement/",
-      "timestamp": 1796242978
-    },
-    {
-      "handle": "chuchu4708",
-      "display_name": "Chu",
-      "region": "us",
-      "slug": "max-consecutive-ones-iii",
-      "title": "Max Consecutive Ones III",
-      "difficulty": "Medium",
-      "paid_only": false,
-      "url_us": "https://leetcode.com/problems/max-consecutive-ones-iii/",
-      "url_cn": "https://leetcode.cn/problems/max-consecutive-ones-iii/",
-      "timestamp": 1796242317
     }
   ]
 }
